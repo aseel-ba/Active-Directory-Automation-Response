@@ -1,4 +1,4 @@
-# Active-Directory-Automation-Response
+# Active-Directory Automation & Response
 
 ## 📌 Project Overview
 
